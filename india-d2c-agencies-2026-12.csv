@@ -1,0 +1,26 @@
+domain,segment,probed_utc,robots_txt_status,llms_txt_status,pricing_md_status,notes
+beminimalist.co,Indian D2C,2026-12-24T23:05:55Z,200,200,404,
+thewholetruthfoods.com,Indian D2C,2026-12-24T23:05:55Z,200,200,404,
+bluetokaicoffee.com,Indian D2C,2026-12-24T23:05:55Z,200,200,404,
+sleepyowl.co,Indian D2C,2026-12-24T23:05:55Z,200,200,404,
+mokobara.com,Indian D2C,2026-12-24T23:05:55Z,200,200,404,
+kapiva.in,Indian D2C,2026-12-24T23:05:55Z,200,200,404,
+boat-lifestyle.com,Indian D2C,2026-12-24T23:06:10Z,200,200,404,Redirected once before 200
+plumgoodness.com,Indian D2C,2026-12-24T23:05:55Z,200,200,404,
+mamaearth.in,Indian D2C,2026-12-24T23:05:55Z,200,200,404,
+healthkart.com,Indian D2C,2026-12-24T23:06:10Z,200,404,404,Missing /llms.txt after redirect
+snitch.co.in,Indian D2C,2026-12-24T23:06:10Z,200,200,404,Trailing User-agent * Disallow / conflict
+wakefit.co,Indian D2C,2026-12-24T23:06:10Z,403,403,403,WAF returned 403 to VerpeakResearchBot/1.0
+headlinehq.in,Indian Shopify Agency,2026-12-24T23:07:48Z,404,404,404,
+futureadymedia.com,Indian Shopify Agency,2026-12-24T23:07:48Z,200,200,200(HTML),/pricing.md returned HTTP 200 text/html soft-404
+digitalrangers.in,Indian Shopify Agency,2026-12-24T23:07:48Z,200,200,404,Allows GPTBot and Google-Extended in robots.txt
+thethirddoor.in,Indian Shopify Agency,2026-12-24T23:07:48Z,200,200,404,Plain-text /llms.txt live
+helloshiva.com,Indian SEO/AEO Agency,2026-12-24T23:29:49Z,200,404,404,
+umecomweb.com,Indian SEO Agency,2026-12-24T23:29:49Z,200,200,404,Rank Math /llms.txt
+electrondevelopers.com,Indian SEO Agency,2026-12-24T23:29:49Z,200,200,404,Plain-text /llms.txt live
+midastouchinfotech.com,Indian GEO Agency,2026-12-24T23:30:07Z,200,404,404,
+gkdigital.in,Indian AEO Agency,2026-12-24T23:30:07Z,200,200,404,GPTBot and OAI-SearchBot rules in robots.txt
+halla.co.in,Indian GEO Agency,2026-12-24T23:30:07Z,200,404,404,
+factoryjet.com,Indian DTC AI SEO Agency,2026-12-24T23:30:07Z,200,200,404,AI bot comments in robots.txt
+markiverse.com,Indian AI SEO Agency,2026-12-24T23:30:07Z,200,200,404,Plain-text /llms.txt live
+ninetriangles.com,Indian AI SEO Agency,2026-12-24T23:30:07Z,200,200,200(HTML),/pricing.md returned HTTP 200 text/html soft-404

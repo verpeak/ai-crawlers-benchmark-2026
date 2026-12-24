@@ -8,6 +8,7 @@ Public, read-only HTTP audit datasets published by **[Verpeak](https://verpeak.c
 | --- | --- | --- |
 | `ai-crawlers-100-brands-2026-12.csv` / `.json` | 100 brands (45 D2C/Shopify, 45 B2B SaaS, 10 agencies) | `2026-12-19T20:40:53Z` |
 | `geo-vendors-readiness-2026-12.csv` / `.json` | 15 AI visibility & SEO vendors | `2026-12-24T19:19:22Z` |
+| `india-d2c-agencies-2026-12.csv` | 12 Indian D2C brands + 13 Indian Shopify/SEO/GEO agencies | `2026-12-24T23:05Z–23:30Z` |
 
 ## Headline Findings
 
@@ -27,6 +28,7 @@ Public, read-only HTTP audit datasets published by **[Verpeak](https://verpeak.c
 ## Free Interactive Tools & Full Write-Ups
 
 - **Open Research Hub:** [verpeak.com/research](https://verpeak.com/research)
+- **India AI Visibility Guide:** [verpeak.com/blog/best-ai-visibility-tool-in-india](https://verpeak.com/blog/best-ai-visibility-tool-in-india)
 - **Test Your Own Domain (42 AI Bots, No Signup):** [verpeak.com/tools/ai-bots-checker](https://verpeak.com/tools/ai-bots-checker)
 - **Validate `/pricing.md`:** [verpeak.com/tools/pricing-md-validator](https://verpeak.com/tools/pricing-md-validator)
 - **Check JSON-LD Schema:** [verpeak.com/tools/json-ld-checker](https://verpeak.com/tools/json-ld-checker)
