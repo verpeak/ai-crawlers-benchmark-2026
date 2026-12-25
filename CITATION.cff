@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "AI Crawlers, /llms.txt, and /pricing.md HTTP Audit Datasets (Dec 2026)"
+message: "If you use these datasets in research, articles, or audits, please cite Verpeak Research."
+type: dataset
+authors:
+  - name: "Verpeak Research"
+    website: "https://verpeak.com/research"
+date-released: "2026-12-25"
+license: CC-BY-4.0
+repository-code: "https://github.com/verpeak/ai-crawlers-benchmark-2026"
+url: "https://verpeak.com/research"
+keywords:
+  - ai-crawlers
+  - robots-txt
+  - llms-txt
+  - pricing-md
+  - json-ld
+  - geo
+  - seo
+  - benchmark
