@@ -23,20 +23,34 @@ Public, read-only HTTP audit datasets published by **[Verpeak](https://verpeak.c
 - **5/15** expose `Offer` / `Product` / `SoftwareApplication` JSON-LD on homepage HTML
 - **3/15** explicitly name AI bots in `robots.txt` at snapshot time (Verpeak subsequently added 11 explicit AI crawler allowances on `2026-12-25`)
 
+## Reproduce & Check Any Domain (Zero Dependencies)
+
+`audit.py` uses only the Python 3 standard library (zero email, zero telemetry, read-only `GET` requests, MIT licensed):
+
+```bash
+# Recompute headline counts straight from the three CSV files
+python3 audit.py --summarize
+
+# Check any domain live for robots.txt AI bots, non-HTML /llms.txt, /pricing.md, and Offer/Product JSON-LD
+python3 audit.py example.com
+```
+
+On macOS framework Python 3.10 builds without system certs, run with Homebrew `python3.13` or install `certifi` rather than disabling TLS verification.
+
 ## Free Interactive Tools & Full Write-Ups
 
 - **Open Research Hub:** [verpeak.com/research](https://verpeak.com/research)
 - **India AI Visibility Guide:** [verpeak.com/blog/best-ai-visibility-tool-in-india](https://verpeak.com/blog/best-ai-visibility-tool-in-india)
-- **Test Your Own Domain (42 AI Bots, No Signup):** [verpeak.com/tools/ai-bots-checker](https://verpeak.com/tools/ai-bots-checker)
+- **Test Your Own Domain (42 AI Bots, Free Web Checker):** [verpeak.com/tools/ai-bots-checker](https://verpeak.com/tools/ai-bots-checker)
 - **Validate `/pricing.md`:** [verpeak.com/tools/pricing-md-validator](https://verpeak.com/tools/pricing-md-validator)
 - **Check JSON-LD Schema:** [verpeak.com/tools/json-ld-checker](https://verpeak.com/tools/json-ld-checker)
 - **OpenAPI 3.1 & Remote MCP Docs:** [verpeak.com/docs](https://verpeak.com/docs)
 - **MIT Starter Templates (JSON-LD, `robots.txt`, `/llms.txt`, `/pricing.md`):** [verpeak/ai-search-json-ld-templates](https://github.com/verpeak/ai-search-json-ld-templates)
-- **MCP Directory Listings:** [Glama](https://glama.ai/mcp/connectors/com.verpeak/verpeak) | [MCPServers.org](https://mcpservers.org/servers/verpeak-com)
+- **MCP Directory Listings:** [Glama](https://glama.ai/mcp/connectors/com.verpeak/verpeak) | [MCPServers.org](https://mcpservers.org/servers/verpeak-com) | [Awesome MCP Servers](https://github.com/Sagargupta16/awesome-mcp-servers)
 
 ## License
 
-Data licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+Data licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). `audit.py` is MIT licensed.
 
 Suggested citation:
 > Verpeak Research (2026). "State of AI Crawlers, /llms.txt, and /pricing.md Across 100 Brands & 15 GEO Vendors." https://verpeak.com/research
