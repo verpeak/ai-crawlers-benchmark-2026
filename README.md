@@ -31,6 +31,7 @@ Public, read-only HTTP audit datasets published by **[Verpeak](https://verpeak.c
 - **Validate `/pricing.md`:** [verpeak.com/tools/pricing-md-validator](https://verpeak.com/tools/pricing-md-validator)
 - **Check JSON-LD Schema:** [verpeak.com/tools/json-ld-checker](https://verpeak.com/tools/json-ld-checker)
 - **OpenAPI 3.1 & Remote MCP Docs:** [verpeak.com/docs](https://verpeak.com/docs)
+- **MIT Starter Templates (JSON-LD, `robots.txt`, `/llms.txt`, `/pricing.md`):** [verpeak/ai-search-json-ld-templates](https://github.com/verpeak/ai-search-json-ld-templates)
 - **MCP Directory Listings:** [Glama](https://glama.ai/mcp/connectors/com.verpeak/verpeak) | [MCPServers.org](https://mcpservers.org/servers/verpeak-com)
 
 ## License
