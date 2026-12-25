@@ -1,29 +1,27 @@
-# AI Crawlers, `/llms.txt` & `/pricing.md` Benchmark (December 2026)
-
 Public, read-only HTTP audit datasets published by **[Verpeak](https://verpeak.com)** under **CC BY 4.0**. Free to quote, analyze, or cite with attribution.
 
 ## Datasets Included
 
-| File | Sample | Scanned (UTC) |
-| --- | --- | --- |
-| `ai-crawlers-100-brands-2026-12.csv` / `.json` | 100 brands (45 D2C/Shopify, 45 B2B SaaS, 10 agencies) | `2026-12-19T20:40:53Z` |
-| `geo-vendors-readiness-2026-12.csv` / `.json` | 15 AI visibility & SEO vendors | `2026-12-24T19:19:22Z` |
-| `india-d2c-agencies-2026-12.csv` | 12 Indian D2C brands + 13 Indian Shopify/SEO/GEO agencies | `2026-12-24T23:05Z–23:30Z` |
+| File | Sample | Scanned (UTC) | Full Write-Up |
+| --- | --- | --- | --- |
+| `ai-crawlers-100-brands-2026-12.csv` / `.json` | 100 brands (45 D2C/Shopify, 45 B2B SaaS, 10 agencies) | `2026-12-19T20:40:53Z` | [100-Brand Study](https://verpeak.com/research/state-of-ai-crawlers-100-brands-2026) |
+| `geo-vendors-readiness-2026-12.csv` / `.json` | 15 AI visibility & SEO vendors | `2026-12-24T19:19:22Z` | [15-Vendor Self-Audit](https://verpeak.com/research/geo-vendors-self-audit-2026) |
+| `india-d2c-agencies-2026-12.csv` | 12 Indian D2C brands + 13 Indian Shopify/SEO/GEO agencies | `2026-12-24T23:05Z-23:30Z` | [Indian D2C & Agency Study](https://verpeak.com/research/indian-d2c-agencies-ai-readiness-2026) |
 
 ## Headline Findings
 
 ### 100-Brand Audit
-- **77/100** serve a non-HTML `/llms.txt` (91% of SaaS, 69% of D2C, 50% of agencies)
-- **21/100** publish `/pricing.md` — **0/45 D2C/Shopify stores** do
+- **77/100** serve a non-HTML `/llms.txt` (41/45 SaaS, 31/45 D2C, 5/10 agencies)
+- **21/100** publish `/pricing.md` (21/45 B2B SaaS, **0/45 D2C/Shopify stores**, 0/10 agencies)
 - **12/100** expose `Product`, `Offer`, `SoftwareApplication`, or `OnlineStore` JSON-LD on the homepage
 - **5/100** returned WAF `403` or `429` blocks to passive GET probes (`bombas.com`, `drinkag1.com`, `whoop.com`, `wakefit.co`, `screamingfrog.co.uk`)
-- **22/95** reachable `robots.txt` files explicitly name individual AI bots
+- **21/95** reachable `robots.txt` files explicitly allow at least one named AI bot (22/95 either allow or block named AI bots, excluding a conflicting wildcard `Disallow: /`)
 
 ### 15 GEO & SEO Vendor Self-Audit
 - **10/15** serve a non-HTML `/llms.txt`
 - **3/15** serve `/pricing.md` (`verpeak.com`, `rankscale.ai`, `withgauge.com`)
 - **5/15** expose `Offer` / `Product` / `SoftwareApplication` JSON-LD on homepage HTML
-- **3/15** explicitly name AI bots in `robots.txt`
+- **3/15** explicitly name AI bots in `robots.txt` at snapshot time (Verpeak subsequently added 11 explicit AI crawler allowances on `2026-12-25`)
 
 ## Free Interactive Tools & Full Write-Ups
 
@@ -33,6 +31,7 @@ Public, read-only HTTP audit datasets published by **[Verpeak](https://verpeak.c
 - **Validate `/pricing.md`:** [verpeak.com/tools/pricing-md-validator](https://verpeak.com/tools/pricing-md-validator)
 - **Check JSON-LD Schema:** [verpeak.com/tools/json-ld-checker](https://verpeak.com/tools/json-ld-checker)
 - **OpenAPI 3.1 & Remote MCP Docs:** [verpeak.com/docs](https://verpeak.com/docs)
+- **MCP Directory Listings:** [Glama](https://glama.ai/mcp/connectors/com.verpeak/verpeak) | [MCPServers.org](https://mcpservers.org/servers/verpeak-com)
 
 ## License
 
