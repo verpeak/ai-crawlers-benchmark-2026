@@ -1,12 +1,12 @@
-Public, read-only HTTP audit datasets published by **[Verpeak](https://verpeak.com)** under **CC BY 4.0**. Free to quote, analyze, or cite with attribution.
+Public, read-only HTTP audit datasets published by **[Verpeak](https://verpeak.com?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)** under **CC BY 4.0**. Free to quote, analyze, or cite with attribution.
 
 ## Datasets Included
 
 | File | Sample | Scanned (UTC) | Full Write-Up |
 | --- | --- | --- | --- |
-| `ai-crawlers-100-brands-2026-12.csv` / `.json` | 100 brands (45 D2C/Shopify, 45 B2B SaaS, 10 agencies) | `2026-12-19T20:40:53Z` | [100-Brand Study](https://verpeak.com/research/state-of-ai-crawlers-100-brands-2026) |
-| `geo-vendors-readiness-2026-12.csv` / `.json` | 15 AI visibility & SEO vendors | `2026-12-24T19:19:22Z` | [15-Vendor Self-Audit](https://verpeak.com/research/geo-vendors-self-audit-2026) |
-| `india-d2c-agencies-2026-12.csv` | 12 Indian D2C brands + 13 Indian Shopify/SEO/GEO agencies | `2026-12-24T23:05Z-23:30Z` | [Indian D2C & Agency Study](https://verpeak.com/research/indian-d2c-agencies-ai-readiness-2026) |
+| `ai-crawlers-100-brands-2026-12.csv` / `.json` | 100 brands (45 D2C/Shopify, 45 B2B SaaS, 10 agencies) | `2026-12-19T20:40:53Z` | [100-Brand Study](https://verpeak.com/research/state-of-ai-crawlers-100-brands-2026?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026) |
+| `geo-vendors-readiness-2026-12.csv` / `.json` | 15 AI visibility & SEO vendors | `2026-12-24T19:19:22Z` | [15-Vendor Self-Audit](https://verpeak.com/research/geo-vendors-self-audit-2026?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026) |
+| `india-d2c-agencies-2026-12.csv` | 12 Indian D2C brands + 13 Indian Shopify/SEO/GEO agencies | `2026-12-24T23:05Z-23:30Z` | [Indian D2C & Agency Study](https://verpeak.com/research/indian-d2c-agencies-ai-readiness-2026?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026) |
 
 ## Headline Findings
 
@@ -39,21 +39,21 @@ On macOS framework Python 3.10 builds without system certs, run with Homebrew `p
 
 ## Free Interactive Tools & Full Write-Ups
 
-- **Open Research Hub:** [verpeak.com/research](https://verpeak.com/research)
-- **India AI Visibility Guide:** [verpeak.com/blog/best-ai-visibility-tool-in-india](https://verpeak.com/blog/best-ai-visibility-tool-in-india)
-- **Test Your Own Domain (42 AI Bots, Free Web Checker):** [verpeak.com/tools/ai-bots-checker](https://verpeak.com/tools/ai-bots-checker)
-- **Validate `/pricing.md`:** [verpeak.com/tools/pricing-md-validator](https://verpeak.com/tools/pricing-md-validator)
-- **Check JSON-LD Schema:** [verpeak.com/tools/json-ld-checker](https://verpeak.com/tools/json-ld-checker)
-- **OpenAPI 3.1 & Remote MCP Docs:** [verpeak.com/docs](https://verpeak.com/docs)
+- **Open Research Hub:** [verpeak.com/research](https://verpeak.com/research?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
+- **India AI Visibility Guide:** [verpeak.com/blog/best-ai-visibility-tool-in-india](https://verpeak.com/blog/best-ai-visibility-tool-in-india?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
+- **Test Your Own Domain (42 AI Bots, Free Web Checker):** [verpeak.com/tools/ai-bots-checker](https://verpeak.com/tools/ai-bots-checker?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
+- **Validate `/pricing.md`:** [verpeak.com/tools/pricing-md-validator](https://verpeak.com/tools/pricing-md-validator?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
+- **Check JSON-LD Schema:** [verpeak.com/tools/json-ld-checker](https://verpeak.com/tools/json-ld-checker?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
+- **OpenAPI 3.1 & Remote MCP Docs:** [verpeak.com/docs](https://verpeak.com/docs?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
 - **MIT Starter Templates (JSON-LD, `robots.txt`, `/llms.txt`, `/pricing.md`):** [verpeak/ai-search-json-ld-templates](https://github.com/verpeak/ai-search-json-ld-templates)
 - **MCP Directory Listings:** [Glama](https://glama.ai/mcp/connectors/com.verpeak/verpeak) | [MCPServers.org](https://mcpservers.org/servers/verpeak-com) | [Awesome MCP Servers](https://github.com/Sagargupta16/awesome-mcp-servers) | [TensorBlock](https://tensorblock.co/mcp/servers/verpeak-com-mcp-ae52cf10) | [Awesome Claude Code Mastery](https://github.com/shahshrey/awesome-claude-code-mastery) | [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) | [Awesome WebMCP Sites](https://lf3551.github.io/awesome-webmcp-sites/) | [Not Human Search (90/100)](https://nothumansearch.ai/site/verpeak.com) | [Skills Directory (100/100)](https://www.skillsdirectory.com/skills/verpeak-ai-search-readiness) | [Noetio](https://noetio.com/ai-marketing-tools/ai-visibility/verpeak)
 
 ## New Guides & Verified Third-Party Profiles (Dec 26, 2026)
 
 - **Technical Guides on Verpeak:**
-  - [OAI-SearchBot vs GPTBot vs ChatGPT-User](https://verpeak.com/blog/oai-searchbot-vs-gptbot-vs-chatgpt-user) (also on [Medium](https://medium.com/@kumawataadarsh1/oai-searchbot-vs-gptbot-vs-chatgpt-user-what-to-allow-in-robots-txt-52c3fa35ca88))
-  - [Shopify agents.md.liquid vs llms.txt.liquid](https://verpeak.com/blog/shopify-agents-md-vs-llms-txt-liquid) (also on [DEV.to](https://dev.to/aadarsh_kumawat/shopify-agentsmdliquid-vs-llmstxtliquid-why-standard-theme-tags-render-blank-gp9))
-  - [Core Web Vitals MCP Workflow](https://verpeak.com/blog/core-web-vitals-mcp-guide)
+  - [OAI-SearchBot vs GPTBot vs ChatGPT-User](https://verpeak.com/blog/oai-searchbot-vs-gptbot-vs-chatgpt-user?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026) (also on [Medium](https://medium.com/@kumawataadarsh1/oai-searchbot-vs-gptbot-vs-chatgpt-user-what-to-allow-in-robots-txt-52c3fa35ca88))
+  - [Shopify agents.md.liquid vs llms.txt.liquid](https://verpeak.com/blog/shopify-agents-md-vs-llms-txt-liquid?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026) (also on [DEV.to](https://dev.to/aadarsh_kumawat/shopify-agentsmdliquid-vs-llmstxtliquid-why-standard-theme-tags-render-blank-gp9))
+  - [Core Web Vitals MCP Workflow](https://verpeak.com/blog/core-web-vitals-mcp-guide?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
   - [GSC API `scope: "generativeAi"` + Regex Workaround (Hashnode)](https://verpeak-notes.hashnode.dev/gsc-api-scope-generative-ai-overviews-ai-mode-regex-2026)
   - [JSON-LD Offer & Product Schema Study (Hashnode)](https://verpeak-notes.hashnode.dev/json-ld-offer-product-schema-100-brands-15-geo-vendors-2026)
 - **Additional Verified Listings & Readiness Scores:** [Ora.ai (73/100, Grade B, #7,882)](https://ora.ai/score/verpeak.com) | [SaaSHub (Verified)](https://www.saashub.com/verpeak) | [LaunchBuff](https://launchbuff.com/products/verpeak-4nzljl) | [Stepthrough / Ynteractive](https://learn.ynteractive.com/content/ai-tools/marketing-social#tool-verpeak) | [Launch Index](https://launchindex.ai/product/286196)
