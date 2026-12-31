@@ -58,6 +58,7 @@ On macOS framework Python 3.10 builds without system certs, run with Homebrew `p
 - **Open Research Hub:** [verpeak.com/research](https://verpeak.com/research?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
 - **India AI Visibility Guide:** [verpeak.com/blog/best-ai-visibility-tool-in-india](https://verpeak.com/blog/best-ai-visibility-tool-in-india?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
 - **Test Your Own Domain (42 AI Bots, Free Web Checker):** [verpeak.com/tools/ai-bots-checker](https://verpeak.com/tools/ai-bots-checker?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
+- **Generate `/llms.txt`:** [verpeak.com/tools/llms-txt-generator](https://verpeak.com/tools/llms-txt-generator?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
 - **Validate `/pricing.md`:** [verpeak.com/tools/pricing-md-validator](https://verpeak.com/tools/pricing-md-validator?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
 - **Check JSON-LD Schema:** [verpeak.com/tools/json-ld-checker](https://verpeak.com/tools/json-ld-checker?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
 - **OpenAPI 3.1 & Remote MCP Docs:** [verpeak.com/docs](https://verpeak.com/docs?utm_source=github&utm_medium=readme&utm_campaign=github-benchmark-2026)
