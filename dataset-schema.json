@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "AI Crawlers, /llms.txt, and /pricing.md HTTP Audit Datasets (Dec 2026)",
+  "description": "Public, read-only HTTP audit datasets measuring robots.txt AI crawler allowances, non-HTML /llms.txt, /pricing.md, WAF 403/429 responses, and Offer/Product JSON-LD across 100 brands, 15 GEO/SEO vendors, and 25 Indian D2C brands and agencies.",
+  "url": "https://github.com/verpeak/ai-crawlers-benchmark-2026",
+  "sameAs": "https://verpeak.com/research",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-31",
+  "temporalCoverage": "2026-12-19/2026-12-24",
+  "measurementTechnique": "Passive read-only Python 3 stdlib HTTP GET audit (audit.py) with Wilson 95% confidence intervals for sample proportions.",
+  "creator": {
+    "@type": "Organization",
+    "name": "Verpeak Research",
+    "url": "https://verpeak.com/research"
+  },
+  "keywords": [
+    "ai-crawlers",
+    "robots.txt",
+    "llms.txt",
+    "pricing.md",
+    "json-ld",
+    "geo",
+    "aeo",
+    "seo",
+    "benchmark"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "100-Brand AI Crawler Audit (CSV)",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/verpeak/ai-crawlers-benchmark-2026/main/ai-crawlers-100-brands-2026-12.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "100-Brand AI Crawler Audit (JSON)",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/verpeak/ai-crawlers-benchmark-2026/main/ai-crawlers-100-brands-2026-12.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "15 GEO & SEO Vendor Self-Audit (CSV)",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/verpeak/ai-crawlers-benchmark-2026/main/geo-vendors-readiness-2026-12.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "15 GEO & SEO Vendor Self-Audit (JSON)",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/verpeak/ai-crawlers-benchmark-2026/main/geo-vendors-readiness-2026-12.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Indian D2C Brands & Agencies AI Readiness Audit (CSV)",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/verpeak/ai-crawlers-benchmark-2026/main/india-d2c-agencies-2026-12.csv"
+    }
+  ]
+}

@@ -23,6 +23,22 @@ Public, read-only HTTP audit datasets published by **[Verpeak](https://verpeak.c
 - **5/15** expose `Offer` / `Product` / `SoftwareApplication` JSON-LD on homepage HTML
 - **3/15** explicitly name AI bots in `robots.txt` at snapshot time (Verpeak subsequently added 11 explicit AI crawler allowances on `2026-12-25`)
 
+## Statistical Note (Wilson 95% Confidence Intervals)
+
+Small-sample proportions (`n = 15` to `n = 100`) carry meaningful sampling uncertainty. For journalists, researchers, and benchmark citations, here are exact Wilson 95% confidence intervals (`z = 1.96`) for the headline counts above:
+
+| Metric | Count | Point Estimate | Wilson 95% CI |
+| --- | --- | --- | --- |
+| 100-Brand `/llms.txt` present | `77/100` | `77.0%` | `67.8%` to `84.2%` |
+| 100-Brand `/pricing.md` present | `21/100` | `21.0%` | `14.2%` to `30.0%` |
+| 100-Brand Offer/Product JSON-LD | `12/100` | `12.0%` | `7.0%` to `19.8%` |
+| 100-Brand WAF `403`/`429` block | `5/100` | `5.0%` | `2.2%` to `11.2%` |
+| 15-Vendor `/llms.txt` present | `10/15` | `66.7%` | `41.7%` to `84.8%` |
+| 15-Vendor Offer/Product JSON-LD | `5/15` | `33.3%` | `15.2%` to `58.3%` |
+| 15-Vendor `/pricing.md` present | `3/15` | `20.0%` | `7.0%` to `45.2%` |
+
+Machine-readable `schema.org/Dataset` metadata is included in [`dataset-schema.json`](./dataset-schema.json) alongside [`CITATION.cff`](./CITATION.cff) for Zenodo, Google Dataset Search, Hugging Face, and Kaggle indexing.
+
 ## Reproduce & Check Any Domain (Zero Dependencies)
 
 `audit.py` uses only the Python 3 standard library (zero email, zero telemetry, read-only `GET` requests, MIT licensed):
